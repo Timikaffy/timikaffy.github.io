@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kafayat Legunsen | Frontend Developer and Applications Support Specialist</title>
+  <meta name="description" content="Kafayat Legunsen is a frontend developer and applications support specialist who builds responsive websites and supports business applications.">
+  <meta property="og:title" content="Kafayat Legunsen | Frontend Developer and Applications Support Specialist">
+  <meta property="og:description" content="Responsive websites and dependable support for business applications.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23e8b02e'/%3E%3Cpath d='M10 7v18M22 7L11 17l11 8' fill='none' stroke='%2314233a' stroke-width='4'/%3E%3C/svg%3E">
+  <script>
+    // Apply the saved theme before first paint so the page doesn't flash.
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("theme"); } catch (e) {}
+      var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="#home">KaffyDev</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>I'm Kaffy, a frontend developer and applications support specialist.</h1>
+          <p>I build clean, responsive websites and keep business applications running smoothly for the people who use them.</p>
+          <div class="actions">
+            <a class="button" href="#contact">Hire me</a>
+            <a class="text-link" href="#projects">See my projects</a>
+          </div>
+        </div>
+        <img class="hero-photo" src="images/kafayat-legunsen.jpg" width="863" height="1080" alt="Kafayat Legunsen smiling, wearing glasses, a mustard floral headwrap and a denim jacket">
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="wrap split">
+        <h2>About me</h2>
+        <div class="prose">
+          <p>I'm Kafayat Legunsen, a frontend developer and applications support specialist. My path into web development began with curiosity and quickly grew into a love for building beautiful, functional websites.</p>
+          <p>I like solving real problems with clean code and thoughtful design, and I keep the person using the site in mind throughout. Away from the code I follow UI/UX trends, learn new tools and sketch ideas for my next side project.</p>
+          <h3>What I work with</h3>
+          <ul class="tools">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li><li>PHP</li><li>MySQL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-ink">
+      <div class="wrap">
+        <h2>What I can do for you</h2>
+        <div class="services">
+          <article>
+            <h3>Frontend development</h3>
+            <p>Responsive websites in clean, efficient HTML, CSS, JavaScript and Bootstrap that work well on phones, tablets and desktops.</p>
+          </article>
+          <article>
+            <h3>UI/UX implementation</h3>
+            <p>Your design mockups turned into working, interactive pages, with close attention to visual detail.</p>
+          </article>
+          <article>
+            <h3>Applications support</h3>
+            <p>Day-to-day support for business applications: solving issues, managing user access, improving workflows and training users.</p>
+          </article>
+          <article>
+            <h3>Website maintenance</h3>
+            <p>Bug fixes, performance tuning and content updates that keep an existing site current and working properly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section section-tint">
+      <div class="wrap split">
+        <h2>Experience</h2>
+        <div class="entries">
+          <article class="entry">
+            <h3>Applications Support Specialist</h3>
+            <p class="meta">Aero Contractors, 2024 – present</p>
+            <p>I help staff get the most out of the business applications they rely on every day, from solving issues and training users to turning manual processes into simpler digital workflows. I also test new systems before launch and build features for the company intranet with HTML, CSS, JavaScript and PHP.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="wrap split">
+        <h2>Projects</h2>
+        <div class="entries">
+          <!-- To add a project, copy one <article class="entry"> block and edit it. -->
+          <article class="entry">
+            <h3>Computer Science Timetable Management System</h3>
+            <p class="meta">B.Sc. final year project, Crescent University. PHP, MySQL, JavaScript and Bootstrap</p>
+            <p>A web app for planning and sharing a department's lecture timetable, with separate access for admins, lecturers and students.</p>
+            <ul>
+              <li>Admins manage users, courses and lecture halls, and assign sessions from 100 to 500 level.</li>
+              <li>It detects clashes when a hall or lecturer is already booked at that time.</li>
+              <li>Lecturers and students see their own timetable and can download it as a CSV file.</li>
+            </ul>
+            <div class="shots">
+              <figure>
+                <a href="images/timetable-assign.png" target="_blank" rel="noopener"><img src="images/timetable-assign.png" width="1897" height="886" loading="lazy" alt="Admin form for assigning a course to a lecture hall, lecturer, day and time, with current sessions listed below"></a>
+                <figcaption>Assigning a session to a hall, lecturer and time</figcaption>
+              </figure>
+              <figure>
+                <a href="images/timetable-halls.png" target="_blank" rel="noopener"><img src="images/timetable-halls.png" width="1897" height="823" loading="lazy" alt="Admin page for adding lecture halls, with a table of hall names, capacities, buildings and facilities"></a>
+                <figcaption>Managing lecture halls</figcaption>
+              </figure>
+              <figure>
+                <a href="images/timetable-student.png" target="_blank" rel="noopener"><img src="images/timetable-student.png" width="1915" height="831" loading="lazy" alt="Student dashboard showing totals for courses, assigned sessions and students"></a>
+                <figcaption>Student dashboard</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="entry">
+            <h3>Smart Complaint Management System</h3>
+            <p class="meta">HND final project, Moshood Abiola Polytechnic</p>
+            <p>A system for managing complaints, built as the final project of my Higher National Diploma in Computer Science.</p>
+          </article>
+          <article class="entry">
+            <h3>This portfolio</h3>
+            <p class="meta">HTML, CSS and JavaScript</p>
+            <p>A responsive site built without a framework. It has light and dark themes, full keyboard navigation and a layout that adapts from phone to desktop.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section section-tint">
+      <div class="wrap split">
+        <h2>Education and training</h2>
+        <div class="entries">
+          <article class="entry">
+            <h3>B.Sc. in Computer Science</h3>
+            <p class="meta">Crescent University, Abeokuta, 2024 – 2026</p>
+          </article>
+          <article class="entry">
+            <h3>HND in Computer Science</h3>
+            <p class="meta">Moshood Abiola Polytechnic, Abeokuta, 2015 – 2021</p>
+          </article>
+          <article class="entry">
+            <h3>Training</h3>
+            <ul>
+              <li>Project Management Professional (PMP)</li>
+              <li>Professional Scrum Master</li>
+              <li>ITIL (Information Technology Infrastructure Library)</li>
+              <li>MySQL databases</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="wrap split">
+        <div>
+          <h2>Let's work together</h2>
+          <ul class="contact-links">
+            <li><a href="mailto:timikaffy202@gmail.com">timikaffy202@gmail.com</a></li>
+            <li><a href="https://wa.me/2348142557470" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://www.linkedin.com/in/legunsen-kafayat" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+        <form id="contact-form">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+          <div class="actions">
+            <button class="button" type="submit" value="email">Send by email</button>
+            <button class="text-link" type="submit" value="whatsapp">Send on WhatsApp</button>
+          </div>
+          <p class="form-note" role="status">Your message opens in your own email app or WhatsApp, ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>&copy; <span id="year">2026</span> Kafayat Legunsen</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
